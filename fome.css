@@ -1,0 +1,77 @@
+body{
+box-sizing: border-box;
+justify-content:center ;
+min-height: 100vh;
+text-align: center;
+align-items: center;
+display: flex;
+background-image: url(baground\ \ view.jpg);
+background-size: cover;
+}
+.cantair{
+    background-color: aqua;
+    height: 400px;
+    width: 300px;
+    border-radius: 15px;
+    background: linear-gradient(to right,green,blue)
+     
+}
+.cantair:hover{
+     animation: shake 0.3s;
+}
+.cantair input{
+    margin-bottom: 0px;
+    margin-top: 25px;
+font-size:20px;
+text-align: center;
+border-color: brown;
+border-radius: 10px;
+background: linear-gradient(to right,lightgray,rgb(51, 51, 69));
+color:greenyellow;
+ 
+}
+.cantair input:hover{
+    background: linear-gradient(to right, red,orange);
+    color: rgba(60, 13, 232, 0.87);
+    
+}
+.cantair h1{
+    color: lightgoldenrodyellow;
+     
+}
+.cantair input:hover{
+    animation: shake 0.3s;
+}
+@keyframes shake
+{
+    0%{transform: translateX(0);}
+    25%{transform: translateX(3px);}
+    50%{transform:
+        translateX(-3px) ;}
+75%{transform: translateX(3px);}
+100%{
+    transform: translateX(0);
+}}
+.input{
+    margin-right: 13rem;
+margin-top:-20px;
+
+    
+}
+.radio{
+    margin-top: -7rem;
+}
+ .link{
+    color: red;
+    font-size: 1.5rem;
+    background-color: lightgray;
+    border-radius: 8px;
+    font-size: cover;
+    border-style: inset;
+    margin-top: 30rem;
+    margin-left: -13rem;
+ }
+ .link:hover{
+    background-color: rgb(0, 255, 26);
+ }
+
